@@ -1,0 +1,1 @@
+var json_Lima_5 = {"type":"FeatureCollection","name":"Lima_5","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"Codigo":"15","Nombre":"LIMA","Provincia":"LIMA","Viviendas":"91506","Hogares":"78665","Poblacion":"268352"},"geometry":{"type":"Point","coordinates":[-77.030918167999971,-12.04532564399994]}}]}
